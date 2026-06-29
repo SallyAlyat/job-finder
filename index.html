@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="header">
+
+        <div class="logo">JobFinder</div>
+         <nav class="navbar">
+
+            <a href="#">Home</a>
+            <a href="#">Jobs</a>
+            <a href="#">Companies</a>
+            <a href="#">Login</a>
+        
+        </nav>   
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Find Your Dream Job</h1>
+            <p>Search thousands of jobs and start your career today.</p>
+            <button onclick="scrollToJobs()">Explore Jobs</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hero.png" alt="Job Search">
+        </div>
+
+    </section>
+
+    <section class="search-section">
+
+        <h2>Search for Jobs</h2>
+        <div class = "search-box">
+            <input type="text" class="search-input" placeholder="Search by job title...">
+            <button onclick="searchJobs()">Search</button>
+            <button onclick="showAllJobs()">Show All</button>
+        </div>
+
+    </section>
+
+    <section class="featured-jobs">
+        <h2>Featured Jobs</h2>
+
+        <div class="jobs-container">
+
+        <a href="job-details.html?job=frontend" class="job-link">
+            <div class="job-card">
+                <h3>Frontend Developer</h3>
+                <p><strong>Company:</strong> ABC</p>
+                <p><strong>Location:</strong> Ramallah</p>
+            </div>
+        </a>
+
+        <a href="job-details.html?job=backend" class="job-link">
+            <div class="job-card">
+                <h3>Backend Developer</h3>
+                <p><strong>Company:</strong> XYZ</p>
+                <p><strong>Location:</strong> Nablus</p>
+            </div>
+        </a>
+
+        <a href="job-details.html?job=designer" class="job-link">
+            <div class="job-card">
+                <h3>UI/UX Designer</h3>
+                <p><strong>Company:</strong> DesignPro</p>
+                <p><strong>Location:</strong> Jerusalem</p>
+            </div>
+        </a>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+
+        <p>&copy; 2026 JobFinder. All Rights Reserved.</p>
+        <div class="footer-links">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

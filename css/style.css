@@ -1,0 +1,217 @@
+body {
+    font-family: 'Inter' , sans-serif;
+    margin: 0;
+    background-color: #f6fbf6;
+    color: black;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: rgb(250, 255, 250);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    padding: 10px;
+    font-size: 32px;
+}
+
+.navbar {
+    display: flex;
+    gap: 40px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+
+    font-size: 20px;
+}
+
+.navbar a:hover {
+    color: rgb(138, 248, 150);
+    transition: 0.3s ease;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.hero-text {
+    width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.hero button {
+    background-color: rgb(56, 136, 90);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.hero button:hover {
+    background-color: #0f5e2c;
+    transform: scale(1.05);
+}
+
+.hero-image img {
+    width: 450px;
+}
+
+.search-section {
+    text-align: center;
+    margin: 50px 0;
+}
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 500px;
+    height: 40px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.search-box button {
+    height: 40px;
+    padding: 0 20px;
+    cursor: pointer;
+}
+
+.featured-jobs {
+    text-align: center;
+    padding: 5px;
+}
+
+.jobs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.job-card {
+    border: 1px solid lightgray;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    background-color: rgb(119, 195, 133);
+}
+
+.job-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.job-card h3 {
+    font-size: 24px;
+}
+
+.job-card p {
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-image img {
+        width: 250px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input {
+        width: 90%;
+    }
+
+    .search-box button {
+        width: 90%;
+    }
+
+    .jobs-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgb(21, 63, 37);
+    margin-top: 50px;
+    color: white;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+
+}
+
+.footer-links a:hover {
+    color: #276627;
+}
+
+.job-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+table {
+    width: 70%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Arial;
+}
+
+th {
+    background-color: rgb(56, 136, 90);
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+tr:nth-child(even) {
+    background-color: #d4f2d9;
+}
+
